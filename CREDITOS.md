@@ -55,7 +55,7 @@ Gym visual.
 
 ## Free Exercise DB — domínio público (Unlicense)
 
-Nomes, categorias e passos em inglês de https://github.com/yuhonas/free-exercise-db, em domínio público (Unlicense). As fotos vêm de um projeto anterior e não têm dono confirmado; entram só como link.
+Nomes, categorias e passos em inglês de https://github.com/yuhonas/free-exercise-db, em domínio público (Unlicense). As fotos desta fonte são paradas e não entram: a biblioteca usa só demonstrações animadas (GIF).
 
 ## Fontes consultadas e não publicadas
 
