@@ -1,6 +1,6 @@
 # Relatório de ingestão da biblioteca de exercícios
 
-Versão do catálogo: `2026.12.16-01939eb8` · gerado em 2026-12-16T08:05:34.192Z
+Versão do catálogo: `2026.12.16-4fcf94bb` · gerado em 2026-12-16T08:46:14.511Z
 
 ## Fontes
 
@@ -19,17 +19,17 @@ Versão do catálogo: `2026.12.16-01939eb8` · gerado em 2026-12-16T08:05:34.192
 
 ## Deduplicação
 
-- 2610 registros das fontes viraram 2031 exercícios (599 registros juntados a outro do mesmo exercício).
+- 2610 registros das fontes viraram 2026 exercícios (604 registros juntados a outro do mesmo exercício).
 
 ## Catálogo
 
-Total: **2031** exercícios.
+Total: **2026** exercícios.
 
 ### Por modalidade
 
 | Valor | Rótulo | Exercícios |
 |---|---|---|
-| `strength` | Musculação / Força | 1902 |
+| `strength` | Musculação / Força | 1897 |
 | `plyometrics` | Pliometria | 92 |
 | `coordination` | Coordenação | 18 |
 | `boxing` | Boxe | 12 |
@@ -39,8 +39,8 @@ Total: **2031** exercícios.
 
 | Valor | Rótulo | Exercícios |
 |---|---|---|
-| `free_weights` | Livres | 850 |
-| `machine` | Máquinas | 450 |
+| `free_weights` | Livres | 846 |
+| `machine` | Máquinas | 449 |
 | `bodyweight` | Peso do corpo | 392 |
 | `accessories` | Acessórios | 278 |
 | `plyo_box` | Caixa de salto | 20 |
@@ -53,7 +53,7 @@ Total: **2031** exercícios.
 ### Situação da curadoria
 
 - `imported_verified` (importado, com mídia): 1225
-- `pending_media` (importado, sem mídia): 786
+- `pending_media` (importado, sem mídia): 781
 - `custom_authored` (escrito para o app): 20
 
 ## Regra do landmine
@@ -63,8 +63,8 @@ Total: **2031** exercícios.
 
 ## Português
 
-- Nomes: 2031 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
-- Passos: 48 com passos completos; 590 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 1393 pendentes (no app, os passos aparecem em inglês, com aviso).
+- Nomes: 2026 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
+- Passos: 48 com passos completos; 590 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 1388 pendentes (no app, os passos aparecem em inglês, com aviso).
 - Dicas: 48 exercícios com dicas em português.
 
 ## Conferências com fontes não publicadas
