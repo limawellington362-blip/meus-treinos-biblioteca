@@ -63,9 +63,9 @@ Total: **2026** exercícios.
 
 ## Português
 
-- Nomes: 2026 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
-- Passos: 48 com passos completos; 590 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 1388 pendentes (no app, os passos aparecem em inglês, com aviso).
-- Dicas: 48 exercícios com dicas em português.
+- Nomes: 2026 em português; 0 pendentes.
+- Passos: 52 com passos completos; 590 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 1388 pendentes (no app, os passos aparecem em inglês, com aviso).
+- Dicas: 52 exercícios com dicas em português.
 
 ## Conferências com fontes não publicadas
 
@@ -75,3 +75,10 @@ Total: **2026** exercícios.
 ## Validação
 
 - Nenhum problema: todos os exercícios seguem o esquema. ✓
+
+## Correção 2026-12-17 — lote 1 (deduplicação e mídia)
+
+- Removidos 48 exercícios duplicados (mesmo movimento, mesmo equipamento e mesmo músculo-alvo), mantendo a versão com GIF quando havia: variações "v.2/v.3", vistas "back/side POV", versões "(mulher)" e duplicatas entre fontes. Catálogo: 2026 → 1978 exercícios (1200 com GIF, 778 sem GIF).
+- Exercícios sem mídia: `media.type` corrigido de `"mp4"` para `"none"` (não havia URL de vídeo).
+- Instruções em português escritas para os exercícios que estavam sem instrução nenhuma (swing unilateral com kettlebell, push press e canivete lateral; a cruz de ferro foi juntada à versão com GIF, levando as instruções junto).
+- Próximos lotes: criar GIF para os 778 restantes (346 Free Exercise DB, 412 MoveKit, 20 escritos para o app), no mesmo padrão de linha dos demais.
