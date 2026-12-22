@@ -2,6 +2,8 @@
 
 Este catálogo junta textos e dados de fontes abertas. As imagens, os GIFs e os vídeos **não estão neste repositório**: o catálogo guarda só o link para onde eles já estão publicados, e cada exercício diz de quem é a mídia.
 
+Alterações em relação às fontes: os passos e os nomes foram traduzidos para o português, e muitos passos foram resumidos.
+
 ## MoveKit — CC BY 4.0
 
 Dados de exercícios e nomes em português: **MoveKit** (https://movekit.com), sob a licença **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). Crédito no formato que a MoveKit pede: "Exercise data by MoveKit (https://movekit.com), licensed under CC BY 4.0." Alterações feitas aqui: classificação por modalidade e equipamento, músculos ligados à lista do app e nomes normalizados.

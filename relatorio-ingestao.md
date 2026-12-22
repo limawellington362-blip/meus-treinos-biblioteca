@@ -1,6 +1,6 @@
 # Relatório de ingestão da biblioteca de exercícios
 
-Versão do catálogo: `2026.12.22-d21bc6e1` · gerado em 2026-12-22T12:22:47.712Z
+Versão do catálogo: `2026.12.22-497f0fd5` · gerado em 2026-12-22T21:49:49.284Z
 
 ## Fontes
 
@@ -67,7 +67,7 @@ Total: **2374** exercícios.
 ## Português
 
 - Nomes: 2374 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
-- Passos: 299 com passos completos; 627 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 1448 pendentes (no app, os passos aparecem em inglês, com aviso).
+- Passos: 2097 com passos completos; 277 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 0 pendentes (no app, os passos aparecem em inglês, com aviso).
 - Dicas: 89 exercícios com dicas em português.
 
 ## Conferências com fontes não publicadas
