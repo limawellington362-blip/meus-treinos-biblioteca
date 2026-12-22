@@ -55,7 +55,11 @@ Gym visual.
 
 ## Free Exercise DB — domínio público (Unlicense)
 
-Nomes, categorias e passos em inglês de https://github.com/yuhonas/free-exercise-db, em domínio público (Unlicense). As fotos desta fonte são paradas e não entram: a biblioteca usa só demonstrações animadas (GIF).
+Nomes, categorias e passos em inglês de https://github.com/yuhonas/free-exercise-db, em domínio público (Unlicense). As fotos entram só como link, em pares (o começo e o fim do movimento) que o app alterna, e só nos exercícios sem GIF; o README da fonte diz que elas vieram de um projeto anterior, sem dono confirmado.
+
+## Open Exercises Dataset (Laurent Wu) — CC BY 4.0
+
+Dados, passos em inglês e GIFs: **Open Exercises Dataset** (https://github.com/laurentwu/open-exercises-dataset), de **Laurent Wu**, sob a licença **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). O README pede os dois links (repositório e licença) e que se diga o que mudou: aqui os dados foram adaptados (nomes em português, classificação por modalidade e equipamento, músculos ligados à lista do app). Os GIFs entram só como link, sem mudança.
 
 ## Fontes consultadas e não publicadas
 
