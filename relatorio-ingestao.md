@@ -1,6 +1,6 @@
 # Relatório de ingestão da biblioteca de exercícios
 
-Versão do catálogo: `2026.12.23-bd20722a` · gerado em 2026-12-23T12:34:02.952Z
+Versão do catálogo: `2026.12.23-158d8c0f` · gerado em 2026-12-23T17:38:44.398Z
 
 ## Fontes
 
@@ -20,35 +20,35 @@ Versão do catálogo: `2026.12.23-bd20722a` · gerado em 2026-12-23T12:34:02.952
 
 ## Deduplicação
 
-- 3978 registros das fontes viraram 2374 exercícios (1661 registros juntados a outro do mesmo exercício).
+- 3978 registros das fontes viraram 2086 exercícios (1948 registros juntados a outro do mesmo exercício).
 
 ## Catálogo
 
-Total: **2374** exercícios.
+Total: **2086** exercícios.
 
 ### Por modalidade
 
 | Valor | Rótulo | Exercícios |
 |---|---|---|
-| `strength` | Musculação / Força | 1907 |
-| `stretching` | Alongamento e mobilidade | 223 |
-| `power` | Potência | 110 |
-| `plyometrics` | Pliometria | 63 |
+| `strength` | Musculação / Força | 1638 |
+| `stretching` | Alongamento e mobilidade | 214 |
+| `power` | Potência | 104 |
+| `plyometrics` | Pliometria | 60 |
 | `coordination` | Coordenação | 38 |
-| `boxing` | Boxe | 24 |
+| `boxing` | Boxe | 23 |
 | `muay_thai` | Muay Thai | 9 |
 
 ### Por equipamento
 
 | Valor | Rótulo | Exercícios |
 |---|---|---|
-| `free_weights` | Livres | 860 |
-| `bodyweight` | Peso do corpo | 502 |
-| `machine` | Máquinas | 459 |
-| `accessories` | Acessórios | 374 |
-| `none` | Sem equipamento | 110 |
-| `landmine` | Landmines | 26 |
-| `plyo_box` | Caixa de salto | 25 |
+| `free_weights` | Livres | 729 |
+| `bodyweight` | Peso do corpo | 466 |
+| `machine` | Máquinas | 370 |
+| `accessories` | Acessórios | 350 |
+| `none` | Sem equipamento | 106 |
+| `plyo_box` | Caixa de salto | 24 |
+| `landmine` | Landmines | 23 |
 | `cones` | Cones | 13 |
 | `agility_ladder` | Escada de agilidade | 3 |
 | `heavy_bag` | Saco de pancada | 1 |
@@ -56,20 +56,20 @@ Total: **2374** exercícios.
 
 ### Situação da curadoria
 
-- `imported_verified` (importado, com mídia): 1696
-- `pending_media` (importado, sem mídia): 621, dos quais 343 com 2 fotos que o app anima
+- `imported_verified` (importado, com mídia): 1572
+- `pending_media` (importado, sem mídia): 457, dos quais 246 com 2 fotos que o app anima
 - `custom_authored` (escrito para o app): 57
 - GIFs desenhados para o app: 0
 
 ## Regra do landmine
 
-- Exercícios em Landmines: 26.
+- Exercícios em Landmines: 23.
 - Nenhum landmine ficou em Livres nem em outro grupo. ✓
 
 ## Português
 
-- Nomes: 2374 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
-- Passos: 2097 com passos completos; 277 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 0 pendentes (no app, os passos aparecem em inglês, com aviso).
+- Nomes: 2086 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
+- Passos: 1879 com passos completos; 207 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 0 pendentes (no app, os passos aparecem em inglês, com aviso).
 - Dicas: 89 exercícios com dicas em português.
 
 ## Conferências com fontes não publicadas
