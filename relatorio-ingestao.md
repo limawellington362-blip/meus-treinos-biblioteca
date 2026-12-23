@@ -1,6 +1,6 @@
 # Relatório de ingestão da biblioteca de exercícios
 
-Versão do catálogo: `2026.12.23-158d8c0f` · gerado em 2026-12-23T17:38:44.398Z
+Versão do catálogo: `2026.12.23-1b2b1d96` · gerado em 2026-12-23T22:12:13.391Z
 
 ## Fontes
 
@@ -20,18 +20,18 @@ Versão do catálogo: `2026.12.23-158d8c0f` · gerado em 2026-12-23T17:38:44.398
 
 ## Deduplicação
 
-- 3978 registros das fontes viraram 2086 exercícios (1948 registros juntados a outro do mesmo exercício).
+- 3978 registros das fontes viraram 2077 exercícios (1957 registros juntados a outro do mesmo exercício).
 
 ## Catálogo
 
-Total: **2086** exercícios.
+Total: **2077** exercícios.
 
 ### Por modalidade
 
 | Valor | Rótulo | Exercícios |
 |---|---|---|
-| `strength` | Musculação / Força | 1638 |
-| `stretching` | Alongamento e mobilidade | 214 |
+| `strength` | Musculação / Força | 1631 |
+| `stretching` | Alongamento e mobilidade | 212 |
 | `power` | Potência | 104 |
 | `plyometrics` | Pliometria | 60 |
 | `coordination` | Coordenação | 38 |
@@ -42,10 +42,10 @@ Total: **2086** exercícios.
 
 | Valor | Rótulo | Exercícios |
 |---|---|---|
-| `free_weights` | Livres | 729 |
-| `bodyweight` | Peso do corpo | 466 |
-| `machine` | Máquinas | 370 |
-| `accessories` | Acessórios | 350 |
+| `free_weights` | Livres | 725 |
+| `bodyweight` | Peso do corpo | 481 |
+| `machine` | Máquinas | 355 |
+| `accessories` | Acessórios | 345 |
 | `none` | Sem equipamento | 106 |
 | `plyo_box` | Caixa de salto | 24 |
 | `landmine` | Landmines | 23 |
@@ -56,8 +56,8 @@ Total: **2086** exercícios.
 
 ### Situação da curadoria
 
-- `imported_verified` (importado, com mídia): 1572
-- `pending_media` (importado, sem mídia): 457, dos quais 246 com 2 fotos que o app anima
+- `imported_verified` (importado, com mídia): 1565
+- `pending_media` (importado, sem mídia): 455, dos quais 244 com 2 fotos que o app anima
 - `custom_authored` (escrito para o app): 57
 - GIFs desenhados para o app: 0
 
@@ -68,8 +68,8 @@ Total: **2086** exercícios.
 
 ## Português
 
-- Nomes: 2086 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
-- Passos: 1879 com passos completos; 207 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 0 pendentes (no app, os passos aparecem em inglês, com aviso).
+- Nomes: 2077 em português; 0 pendentes (lista em `pendentes-nomes.json`; no app, aparecem em inglês).
+- Passos: 1870 com passos completos; 207 só com o resumo em português do MoveKit (no app, o resumo vem junto dos passos em inglês, quando a fonte tem); 0 pendentes (no app, os passos aparecem em inglês, com aviso).
 - Dicas: 89 exercícios com dicas em português.
 
 ## Conferências com fontes não publicadas
