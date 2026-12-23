@@ -1,6 +1,6 @@
 # Relatório de ingestão da biblioteca de exercícios
 
-Versão do catálogo: `2026.12.22-497f0fd5` · gerado em 2026-12-22T21:49:49.284Z
+Versão do catálogo: `2026.12.23-bd20722a` · gerado em 2026-12-23T12:34:02.952Z
 
 ## Fontes
 
@@ -30,9 +30,10 @@ Total: **2374** exercícios.
 
 | Valor | Rótulo | Exercícios |
 |---|---|---|
-| `strength` | Musculação / Força | 1992 |
+| `strength` | Musculação / Força | 1907 |
 | `stretching` | Alongamento e mobilidade | 223 |
-| `plyometrics` | Pliometria | 88 |
+| `power` | Potência | 110 |
+| `plyometrics` | Pliometria | 63 |
 | `coordination` | Coordenação | 38 |
 | `boxing` | Boxe | 24 |
 | `muay_thai` | Muay Thai | 9 |
@@ -58,6 +59,7 @@ Total: **2374** exercícios.
 - `imported_verified` (importado, com mídia): 1696
 - `pending_media` (importado, sem mídia): 621, dos quais 343 com 2 fotos que o app anima
 - `custom_authored` (escrito para o app): 57
+- GIFs desenhados para o app: 0
 
 ## Regra do landmine
 

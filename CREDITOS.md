@@ -1,6 +1,6 @@
 # Créditos e licenças da biblioteca de exercícios
 
-Este catálogo junta textos e dados de fontes abertas. As imagens, os GIFs e os vídeos **não estão neste repositório**: o catálogo guarda só o link para onde eles já estão publicados, e cada exercício diz de quem é a mídia.
+Este catálogo junta textos e dados de fontes abertas. As imagens, os GIFs e os vídeos das fontes **não estão neste repositório**: o catálogo guarda só o link para onde eles já estão publicados, e cada exercício diz de quem é a mídia.
 
 Alterações em relação às fontes: os passos e os nomes foram traduzidos para o português, e muitos passos foram resumidos.
 

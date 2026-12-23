@@ -36,7 +36,7 @@ Ele é gerado por um processo que junta as fontes, os nomes em português e as c
 
 ## 3. Formato de um exercício
 
-Todos os campos são obrigatórios, menos `outros_ids` e `quadros`. Campo com outro nome é recusado.
+Todos os campos são obrigatórios, menos `outros_ids`, `quadros` e `modalidade_nova`. Campo com outro nome é recusado.
 
 | Campo | O que vai nele |
 |---|---|
@@ -54,8 +54,11 @@ Todos os campos são obrigatórios, menos `outros_ids` e `quadros`. Campo com ou
 | `curation_status` | `imported_verified`, `pending_media` ou `custom_authored` |
 | `outros_ids` (opcional) | ids antigos que este exercício substituiu |
 | `quadros` (opcional) | `{ "fotos": ["https://…/0.jpg", "https://…/1.jpg"], "source_license": "crédito" }`, só para quem não tem GIF |
+| `modalidade_nova` (opcional) | `power` (Potência) |
 
-Exercício de landmine (barra presa no chão por uma ponta) tem `equipment` igual a `landmine` e `modality` igual a `strength`.
+**Potência** é acelerar uma carga externa o mais rápido possível: levantamento de peso olímpico, push press, swing, salto segurando peso, arremesso e batida de bola. Ela vai em `modalidade_nova`, e `modality` fica com a categoria antiga (`strength` ou `plyometrics`). `modality` igual a `power` é recusado: a versão 1.6.0 do app e as anteriores esconderiam o exercício.
+
+Exercício de landmine (barra presa no chão por uma ponta) tem `equipment` igual a `landmine` e `modality` igual a `strength`; se for de Potência, leva também `modalidade_nova`.
 
 **`media.type` só aceita `gif`, `mp4`, `webp` ou `image`.** O valor `none` não existe: foi ele que escondeu 778 exercícios em 17/12/2026. Os cinco campos de `media` estão sempre presentes.
 
