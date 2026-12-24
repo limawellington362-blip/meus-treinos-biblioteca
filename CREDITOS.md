@@ -65,7 +65,7 @@ Dados, passos em inglês e GIFs: **Open Exercises Dataset** (https://github.com/
 
 ## GIFs do Meus Treinos
 
-A pasta `gifs/` tem 80 GIFs desenhados para este app, para os exercícios sem GIF em nenhuma fonte. O movimento foi escrito a partir do texto do exercício, sem copiar GIF nem vídeo de ninguém. O corpo do boneco é o do **MakeHuman** (https://github.com/makehumancommunity/makehuman), em domínio público (**CC0 1.0**, https://creativecommons.org/publicdomain/zero/1.0/).
+A pasta `gifs/` tem 120 GIFs desenhados para este app, para os exercícios sem GIF em nenhuma fonte. O movimento foi escrito a partir do texto do exercício, sem copiar GIF nem vídeo de ninguém. O corpo do boneco é o do **MakeHuman** (https://github.com/makehumancommunity/makehuman), em domínio público (**CC0 1.0**, https://creativecommons.org/publicdomain/zero/1.0/).
 
 ## Fontes consultadas e não publicadas
 
