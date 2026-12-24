@@ -63,6 +63,10 @@ Nomes, categorias e passos em inglês de https://github.com/yuhonas/free-exercis
 
 Dados, passos em inglês e GIFs: **Open Exercises Dataset** (https://github.com/laurentwu/open-exercises-dataset), de **Laurent Wu**, sob a licença **CC BY 4.0** (https://creativecommons.org/licenses/by/4.0/). O README pede os dois links (repositório e licença) e que se diga o que mudou: aqui os dados foram adaptados (nomes em português, classificação por modalidade e equipamento, músculos ligados à lista do app). Os GIFs entram só como link, sem mudança.
 
+## GIFs do Meus Treinos
+
+A pasta `gifs/` tem 80 GIFs desenhados para este app, para os exercícios sem GIF em nenhuma fonte. O movimento foi escrito a partir do texto do exercício, sem copiar GIF nem vídeo de ninguém. O corpo do boneco é o do **MakeHuman** (https://github.com/makehumancommunity/makehuman), em domínio público (**CC0 1.0**, https://creativecommons.org/publicdomain/zero/1.0/).
+
 ## Fontes consultadas e não publicadas
 
 - **ExerciseDB (API v1)**, https://oss.exercisedb.dev — termos dos dados não confirmados; usada só para conferência.

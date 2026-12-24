@@ -30,7 +30,7 @@ Ele é gerado por um processo que junta as fontes, os nomes em português e as c
 - **Nome e GIF** mostram a mesma coisa. Vale o que aparece no GIF.
 - **Dois exercícios não têm o mesmo nome em português.** Diga a diferença no nome.
 - **Mídia** é sempre animada (GIF), de fonte que permite o uso, com o crédito. Foto parada não entra. Sem GIF, valem 2 fotos do começo e do fim do movimento, em `quadros`.
-- **Fonte nova de mídia** só aparece depois de uma versão nova do app: hoje ele mostra GIFs do Exercises Dataset e do Open Exercises Dataset, e fotos do Free Exercise DB. Coloque a fonte em `fontes`, para ela ser avaliada.
+- **Fonte nova de mídia** só aparece depois de uma versão nova do app: hoje ele mostra GIFs do Exercises Dataset, do Open Exercises Dataset e os desenhados para o app (pasta `gifs/`), e fotos do Free Exercise DB. Coloque a fonte em `fontes`, para ela ser avaliada.
 - **Texto e técnica** vêm de fonte confiável citada em `motivo` ou em `fontes`. Nada inventado.
 - Este repositório guarda só texto, créditos e links: nenhuma imagem, nenhum vídeo e nenhum dado pessoal.
 

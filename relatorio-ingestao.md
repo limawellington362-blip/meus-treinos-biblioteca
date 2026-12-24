@@ -1,6 +1,6 @@
 # Relatório de ingestão da biblioteca de exercícios
 
-Versão do catálogo: `2026.12.23-1b2b1d96` · gerado em 2026-12-23T22:12:13.391Z
+Versão do catálogo: `2026.12.24-115cf25a` · gerado em 2026-12-24T03:44:38.293Z
 
 ## Fontes
 
@@ -56,10 +56,10 @@ Total: **2077** exercícios.
 
 ### Situação da curadoria
 
-- `imported_verified` (importado, com mídia): 1565
-- `pending_media` (importado, sem mídia): 455, dos quais 244 com 2 fotos que o app anima
+- `imported_verified` (importado, com mídia): 1607
+- `pending_media` (importado, sem mídia): 413, dos quais 244 com 2 fotos que o app anima
 - `custom_authored` (escrito para o app): 57
-- GIFs desenhados para o app: 0
+- GIFs desenhados para o app: 80
 
 ## Regra do landmine
 
