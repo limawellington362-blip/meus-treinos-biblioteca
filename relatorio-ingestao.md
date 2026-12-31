@@ -1,6 +1,6 @@
 # Relatório de ingestão da biblioteca de exercícios
 
-Versão do catálogo: `2026.12.31-e32cf3cc` · gerado em 2026-12-31T12:52:57.016Z
+Versão do catálogo: `2026.12.31-94727e9e` · gerado em 2026-12-31T13:59:39.786Z
 
 ## Fontes
 
